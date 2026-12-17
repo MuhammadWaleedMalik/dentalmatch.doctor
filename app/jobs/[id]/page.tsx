@@ -1,11 +1,13 @@
 "use client";
+import { useParams as useNextParams } from "next/navigation";
 
 import { useEffect, useState } from "react";
 import { useSession } from "next-auth/react";
 import { toast } from "sonner";
 import { useRouter } from "next/navigation";
 
-export default function JobDetailsPage({ params }: { params: { id: string } }) {
+export default function JobDetailsPage() {
+  const params = useNextParams<{ id: string }>();
   const { data: session } = useSession();
   const router = useRouter();
   

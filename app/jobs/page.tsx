@@ -1,11 +1,12 @@
 "use client";
+import { Suspense as RouteSuspense } from "react";
 
 import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { Search } from "lucide-react";
 
-export default function JobsPage() {
+function JobsContent() {
   const searchParams = useSearchParams();
   const categoryParam = searchParams.get("category");
   
@@ -131,4 +132,8 @@ export default function JobsPage() {
       </div>
     </div>
   );
+}
+
+export default function JobsPage() {
+  return <RouteSuspense fallback={null}><JobsContent /></RouteSuspense>;
 }

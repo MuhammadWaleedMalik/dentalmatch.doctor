@@ -7,8 +7,9 @@ import Job from '@/models/Job';
 
 export async function PATCH(
   req: Request,
-  { params }: { params: { id: string } }
+  { params: routeParams }: { params: Promise<{ id: string }> }
 ) {
+  const params = await routeParams;
   try {
     const session = await getServerSession(authOptions);
     if (!session || (session.user as any).role !== 'employer') {
@@ -50,8 +51,9 @@ export async function PATCH(
 
 export async function DELETE(
   req: Request,
-  { params }: { params: { id: string } }
+  { params: routeParams }: { params: Promise<{ id: string }> }
 ) {
+  const params = await routeParams;
   try {
     const session = await getServerSession(authOptions);
     if (!session || (session.user as any).role !== 'seeker') {

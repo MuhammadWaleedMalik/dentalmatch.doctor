@@ -38,7 +38,8 @@ const pageData: Record<string, { title: string, subtitle: string, content: strin
   }
 };
 
-export default function ResourcePage({ params }: { params: { slug: string } }) {
+export default async function ResourcePage({ params: routeParams }: { params: Promise<{ slug: string }> }) {
+  const params = await routeParams;
   const data = pageData[params.slug];
 
   if (!data) {

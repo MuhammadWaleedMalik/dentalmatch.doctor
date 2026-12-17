@@ -13,7 +13,8 @@ const employerData: Record<string, { title: string, subtitle: string, content: s
   }
 };
 
-export default function EmployerPage({ params }: { params: { slug: string } }) {
+export default async function EmployerPage({ params: routeParams }: { params: Promise<{ slug: string }> }) {
+  const params = await routeParams;
   const data = employerData[params.slug];
 
   if (!data) {
