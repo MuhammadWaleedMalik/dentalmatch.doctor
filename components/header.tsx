@@ -16,7 +16,7 @@ export function Header() {
             {/* Logo Placeholder */}
             <div className="flex items-center text-xl font-bold text-slate-800">
                <span className="text-teal-500 mr-2 rounded-full border-2 border-teal-500 border-l-orange-500 w-8 h-8 flex items-center justify-center tracking-tighter italic">D</span>
-               DentalPost
+               DentalMatch
             </div>
           </Link>
 

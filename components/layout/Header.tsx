@@ -18,7 +18,7 @@ export default function Header() {
               <div className="h-8 w-8 rounded-full bg-teal-500 flex items-center justify-center">
                 <span className="text-white font-bold text-sm">D</span>
               </div>
-              <span className="text-xl font-semibold text-gray-900">DentalPost</span>
+              <span className="text-xl font-semibold text-gray-900">DentalMatch</span>
             </div>
           </Link>
 

@@ -26,12 +26,12 @@ export default function FeaturesSection() {
     <section className="py-20 bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-4">
-          <p className="text-teal-600 font-semibold mb-2">WHY DENTALPOST</p>
+          <p className="text-teal-600 font-semibold mb-2">WHY DentalMatch</p>
           <h2 className="text-4xl font-bold text-gray-900 mb-4">
             More than a job board
           </h2>
           <p className="text-gray-600 text-lg mb-8">
-            DentalPost gives you the career tools you need.
+            DentalMatch gives you the career tools you need.
           </p>
           <Button className="bg-orange-500 hover:bg-orange-600 text-white mb-12">
             Create your account

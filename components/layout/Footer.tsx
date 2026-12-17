@@ -13,7 +13,7 @@ export default function Footer() {
               <div className="h-10 w-10 rounded-full bg-teal-500 flex items-center justify-center">
                 <span className="text-white font-bold">D</span>
               </div>
-              <span className="text-2xl font-semibold text-gray-900">DentalPost</span>
+              <span className="text-2xl font-semibold text-gray-900">DentalMatch</span>
             </div>
           </Link>
           <p className="text-gray-600 max-w-2xl mx-auto">

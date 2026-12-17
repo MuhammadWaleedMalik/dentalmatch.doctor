@@ -20,7 +20,7 @@ export default function ReportSection() {
               Uncover valuable insights and understand the pay standards for the whole industry.
             </p>
             <p className="text-gray-600 mb-8 leading-relaxed">
-              Download DentalPost's Annual Salary Survey for 2026 to see where you compare.
+              Download DentalMatch's Annual Salary Survey for 2026 to see where you compare.
             </p>
             <Button className="bg-orange-500 hover:bg-orange-600 text-white">
               <Download className="mr-2 h-4 w-4" />

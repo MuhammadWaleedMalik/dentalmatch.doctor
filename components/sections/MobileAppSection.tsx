@@ -17,12 +17,12 @@ export default function MobileAppSection() {
           <div>
             <p className="text-teal-600 font-semibold mb-2">MOBILE APP</p>
             <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              Use DentalPost anytime, anywhere,
+              Use DentalMatch anytime, anywhere,
               <br />
               on any device
             </h2>
             <p className="text-gray-600 mb-6">
-              Our mobile apps put the power of DentalPost right at your fingertips.
+              Our mobile apps put the power of DentalMatch right at your fingertips.
             </p>
 
             <ul className="space-y-3 mb-8">
