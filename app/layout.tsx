@@ -9,7 +9,9 @@ import { Toaster } from 'sonner';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'DentalPost',
+  icons: {"icon":"/dentalmatch.png"},
+
+  title: "dentalmatch",
   description: 'The Leading Dental Job Board',
 };
 
